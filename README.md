@@ -4,7 +4,7 @@
 
 BSD3523 Machine Learning · Group Project · Team: _[team name]_
 
-🔗 **Live app:** _[add Streamlit Cloud link after deployment]_
+🔗 **Live app:** (https://ffb-quality-predictor.streamlit.app/)
 
 ---
 
@@ -39,8 +39,8 @@ ffb-quality-app/
 ## Run locally
 
 ```bash
-git clone <repo-url>
-cd ffb-quality-app
+git clone https://github.com/Misznena77/Project-ML-.git
+cd Project-ML-
 pip install -r requirements.txt
 python train_placeholder.py   # only needed if models/ffa_model.joblib is missing
 streamlit run app.py
@@ -78,6 +78,6 @@ Synthetic FFB collection logistics dataset (Pahang, Malaysia, Oct 2025 to Sep 20
 |---|---|
 | Shakila | Team Leader |
 | Hafiz | Data Engineer |
-| _[name]_ | Data Analyst |
-| _[name]_ | Machine Learning Engineer |
-| Nena | System Developer |
+| Vasanth | Data Analyst |
+| Iman Iskandar | Machine Learning Engineer |
+| Aina Najiha | System Developer |
