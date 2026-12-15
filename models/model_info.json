@@ -1,0 +1,25 @@
+{
+  "model_name": "HistGradientBoostingRegressor (placeholder)",
+  "MAE": 0.1207,
+  "RMSE": 0.1517,
+  "R2": 0.44,
+  "train_seconds": 6.77,
+  "n_train": 7798,
+  "n_test": 1950,
+  "features": [
+    "road_distance_km",
+    "rainfall_mm",
+    "harvest_start_hour",
+    "departure_hour",
+    "wait_before_departure_h",
+    "expected_queue_min",
+    "ffb_weight_t",
+    "truck_capacity_t",
+    "truck_age_years",
+    "palm_age_years",
+    "month",
+    "road_surface",
+    "terrain",
+    "mill_id"
+  ]
+}
